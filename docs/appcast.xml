@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Quickmoji</title>
+        <item>
+            <title>1.6.2</title>
+            <pubDate>Sun, 06 Dec 2026 11:15:17 +0800</pubDate>
+            <sparkle:version>1.6.2</sparkle:version>
+            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/TheShadowNinjaGMD/quickmoji/releases/download/v1.6.2/Quickmoji-1.6.2.zip" length="1960202" type="application/octet-stream" sparkle:edSignature="Ado2Z56Tt/14xLqRzCU1z5nWNAN5tpLcwZ5gJT2p/CXK/OfDWTZRahxI7BYGTvYTONK+0zgdxMPVmqjyCEcxBA=="/>
+        </item>
+    </channel>
+</rss>
