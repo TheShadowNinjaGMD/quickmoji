@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>Quickmoji</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.anay.patro.quickmoji</string>
+	<key>CFBundleName</key>
+	<string>Quickmoji</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.6.3</string>
+	<key>CFBundleVersion</key>
+	<string>1.6.3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://theshadowninjagmd.github.io/quickmoji/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>v8QtgU6qJWsiZLyNnxqrUpda4N9N65FZ99JojMNhnY4=</string>
+</dict>
+</plist>
